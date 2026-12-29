@@ -48,6 +48,35 @@ $ ./current_mission.sh
 [ ] Next level: 1,000,000 subscribers ... loading ██████░░░░ 60%
 ```
 
+
+## `> ./stats --live`
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=mremon01634-wq&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00ff41&icon_color=00ff41&text_color=c9d1d9" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mremon01634-wq&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00ff41&text_color=c9d1d9" />
+
+<img src="https://streak-stats.demolab.com/?user=mremon01634-wq&theme=tokyonight&hide_border=true&background=0d1117&ring=00ff41&fire=00ff41&currStreakLabel=00ff41" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=mremon01634-wq&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=00ff41&line=00ff41&point=ffffff" />
+
+<img src="https://github-profile-trophy.vercel.app/?username=mremon01634-wq&theme=tokyonight&no-frame=true&no-bg=true&column=7" />
+
+</div>
+
+## `> ls ~/arsenal`
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,js,html,css,git,github,vscode,linux&theme=dark" />
+
+</div>
+
+```text
+[ACCESS GRANTED]  Welcome to EMON's terminal.
+[WARNING]         Creativity detected. Proceed with curiosity.
+```
+
 ## `> ping emon`
 
 ```bash
