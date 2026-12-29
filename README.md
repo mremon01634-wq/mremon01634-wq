@@ -1,1 +1,73 @@
-IyBIaSwgSSdtIE1vaGFtbWFkIEF6aXp1bCBJc2xhbSBFbW9uIPCfkYsKCiMjIyDwn6SWIEFJIE1hc3RlciB8IPCfjqwgQ29udGVudCBDcmVhdG9yIHwg8J+SvCBFbnRyZXByZW5ldXIg4oCUIENoYXR0b2dyYW0sIEJhbmdsYWRlc2gKCldlbGNvbWUgdG8gbXkgR2l0SHViISBJIGNyZWF0ZSBCYW5nbGEgY2FydG9vbiB2aWRlb3Mgd2l0aCBQeXRob24gYW5pbWF0aW9uIGFuZCBBSSB2b2ljZXMsIHRlYWNoIEFJIGluIHNpbXBsZSBCYW5nbGEsIGFuZCBydW4gc2V2ZXJhbCBvbmxpbmUgYnVzaW5lc3NlcyBmcm9tIENoYXR0b2dyYW0sIEJhbmdsYWRlc2guCgotLS0KCiMjIPCfmoAgV2hhdCBJIERvCgotIPCfjqwgKipFTU9OIENBUlRPT04gVFYqKiDigJQgQmFuZ2xhIGNhcnRvb24gbmV3cyAmIGZhbWlseS1jb21lZHkgdmlkZW9zLCBhbmltYXRlZCB3aXRoIG15IG93biBQeXRob24gKFBJTCkgY2FydG9vbiBnZW5lcmF0b3Igd2l0aCBwZXItY2hhcmFjdGVyIEJhbmdsYSB2b2ljZXMKLSDwn6SWICoqQUkgTWFzdGVyIENsYXNzKiog4oCUIGZyZWUgQUkgbGVzc29ucyBpbiBCYW5nbGEgb24gRmFjZWJvb2s6IEFJIGltYWdlcywgdmlkZW9zLCB2b2ljZSwgY2FwdGlvbnMgYW5kIGNvbnRlbnQgbW9uZXRpc2F0aW9uCi0g8J+OpSAqKlN0dWRpbyBIRCAyKiog4oCUIHBob3RvZ3JhcGh5ICYgdmlkZW9ncmFwaHkgc2VydmljZXMKLSDwn4+gICoqRW1vbiBQcm9wZXJ0eSBQb2ludCoqIOKAlCBsYW5kLCBwbG90cywgZmxhdHMgJiBob3VzZXMgaW4gQ2hhdHRvZ3JhbQotIPCfk7YgKipFTU9OIFRlbGVjb20qKiDigJQgbW9iaWxlIGludGVybmV0ICYgbWludXRlIHBhY2thZ2VzICgzMC1kYXkgcGFja3MpCi0g4pqZ77iPICoqQUkgRW5naW5lZXJpbmcgU3R1ZGlvKiog4oCUIGVuZ2luZWVyaW5nIGVkdWNhdGlvbiBzZXJpZXM6IGFsbCAyNSBlbmdpbmVlcmluZyBkZXBhcnRtZW50cyBleHBsYWluZWQgaW4gQmFuZ2xhICYgRW5nbGlzaAoKIyMg8J+boO+4jyBTa2lsbHMgJiBUb29scwoKLSBQeXRob24gKFBJTC1iYXNlZCAyRCBjYXJ0b29uIGFuaW1hdGlvbikKLSBBSSBjb250ZW50IGNyZWF0aW9uIOKAlCBpbWFnZSwgdmlkZW8sIHZvaWNlICYgc2NyaXB0Ci0gVmlkZW8gcHJvZHVjdGlvbiAmIGVkaXRpbmcgZm9yIEZhY2Vib29rIFJlZWxzIGFuZCBZb3VUdWJlIFNob3J0cwotIFNvY2lhbCBtZWRpYSBtYXJrZXRpbmcgJiBwYWdlIG1hbmFnZW1lbnQKLSBIVE1MIC8gQ1NTIC8gSmF2YVNjcmlwdCAobGVhcm5pbmcpCgojIyDwn46vIEN1cnJlbnQgUHJvamVjdHMKCi0g8J+TuiBFTU9OIENBUlRPT04gVFYgdmlkZW8gc2VyaWVzIChuZXcgZXBpc29kZXMgcmVndWxhcmx5KQotIPCfk5ogRW5naW5lZXJpbmcgRGVwYXJ0bWVudCBTZXJpZXMg4oCUIDI1IGRlcGFydG1lbnRzLCBwb3N0cyArIHZpZGVvcwotIPCfkI0gU25ha2UgRWR1Y2F0aW9uIFNlcmllcyAmIPCflYwgQ2hhdHRvZ3JhbSBNYXphciBTZXJpZXMKCiMjIPCfk6sgQ29ubmVjdCBXaXRoIE1lCgotIOKWtu+4jyBZb3VUdWJlOiAqKk1yIEVtb24qKiDigJQgaHR0cHM6Ly93d3cueW91dHViZS5jb20vQE1yRW1vbi10NHAKLSDwn5OYIEZhY2Vib29rOiBNb2hhbW1hZCBBeml6dWwgSXNsYW0gRW1vbgotIPCfkqwgV2hhdHNBcHAgKGluZm8pOiAwMTkxNDI1NjQ3MwotIPCfk54gQ29udGFjdDogMDE4Nzk4NTI3NTgKCi0tLQoK4q2QICpUaGFua3MgZm9yIHZpc2l0aW5nIG15IHByb2ZpbGUhKgo=
+<div align="center">
+
+![EMON Terminal Banner](banner.svg)
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=2600&pause=900&color=00FF41&center=true&vCenter=true&width=760&lines=root%40emon%3A~%23+whoami;Mohammad+Azizul+Islam+Emon;AI+Master+%7C+Cartoon+Creator+%7C+Entrepreneur;Building+the+future+from+Chattogram%2C+Bangladesh)](https://github.com/mremon01634-wq)
+
+</div>
+
+```bash
+root@emon:~# whoami
+> Mohammad Azizul Islam Emon
+> Editor & Publisher — Desh Bangla News 24
+> Location: Chattogram, Bangladesh
+> Status: ONLINE ●
+```
+
+## `> whoami --full`
+
+```text
+╔══════════════════════════════════════════════════════════════╗
+║  EMON CARTOON TV      :: Bangla 3D cartoon, new story daily  ║
+║  AI MASTER CLASS      :: Free AI lessons in simple Bangla    ║
+║  DESH BANGLA NEWS 24  :: Verified news, Chattogram first     ║
+║  EMON TELECOM         :: Mobile internet & minute packs      ║
+║  EMON SHOP            :: Online products, cash on delivery   ║
+║  GHARE BOSE SEBA      :: Home services, ordered from home    ║
+╚══════════════════════════════════════════════════════════════╝
+```
+
+## `> ls ~/skills`
+
+![AI](https://img.shields.io/badge/AI_Content-000000?style=for-the-badge&logo=openai&logoColor=00FF41)
+![Video](https://img.shields.io/badge/Video_Editing-000000?style=for-the-badge&logo=youtube&logoColor=00FF41)
+![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=00FF41)
+![HTML](https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=00FF41)
+![CSS](https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css3&logoColor=00FF41)
+![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=00FF41)
+![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=00FF41)
+
+## `> ./current_mission.sh`
+
+```bash
+$ ./current_mission.sh
+[✓] EMON CARTOON TV — Bangla / English / Arabic cartoon series
+[✓] Desh Bangla News 24 — daily verified bulletin
+[✓] AI Master — teaching AI in Bangla, step by step
+[✓] Books, courses & online business — building every day
+[ ] Next level: 1,000,000 subscribers ... loading ██████░░░░ 60%
+```
+
+## `> ping emon`
+
+```bash
+$ ping emon
+64 bytes from Chattogram: time=0.001ms  ● ONLINE
+```
+
+- ▶️ **YouTube:** EMON CARTOON TV — `@EmonCartoonTVOfficial`
+- 📘 **Facebook:** Mohammad Azizul Islam Emon
+- 💬 **WhatsApp (info):** 01914-256473
+- 📞 **Contact:** 01879-852758
+
+<div align="center">
+
+```text
+root@emon:~# echo "Thanks for visiting. See you in the next commit."
+> Thanks for visiting. See you in the next commit.
+root@emon:~# █
+```
+
+![Profile Views](https://komarev.com/ghpvc/?username=mremon01634-wq&color=00ff41&style=flat-square&label=PROFILE+VIEWS)
+
+</div>

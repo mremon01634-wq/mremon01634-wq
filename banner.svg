@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <rect width="1200" height="320" fill="#000000"/>
+  <rect x="8" y="8" width="1184" height="304" fill="none" stroke="#00ff41" stroke-width="2"/>
+  <g font-family="monospace" fill="#003b00" font-size="16">
+    <text x="30" y="40">01010100 01101000 01100101 00100000 01001101 01100001 01110100 01110010 01101001 01111000</text>
+    <text x="30" y="300">root@emon:~# ./build_future.sh --ai --cartoon --business &amp;&amp; echo "ACCESS GRANTED"</text>
+    <text x="820" y="40">1010101010101010</text>
+    <text x="820" y="70">0101010101010101</text>
+    <text x="820" y="100">1010101010101010</text>
+    <text x="820" y="250">0101010101010101</text>
+    <text x="820" y="280">1010101010101010</text>
+  </g>
+  <g font-family="monospace" text-anchor="middle">
+    <text x="600" y="95" font-size="26" fill="#00ff41">root@emon:~# whoami</text>
+    <text x="600" y="175" font-size="92" font-weight="bold" fill="#00ff41" letter-spacing="8">E M O N</text>
+    <text x="600" y="220" font-size="28" fill="#baffc9">AI MASTER  |  CARTOON CREATOR  |  ENTREPRENEUR</text>
+    <text x="600" y="262" font-size="22" fill="#00cc33">Chattogram, Bangladesh  ::  Desh Bangla News 24</text>
+  </g>
+  <circle cx="42" cy="42" r="8" fill="#ff5f56"/>
+  <circle cx="70" cy="42" r="8" fill="#ffbd2e"/>
+  <circle cx="98" cy="42" r="8" fill="#27c93f"/>
+</svg>
