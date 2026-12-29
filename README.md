@@ -100,3 +100,22 @@ root@emon:~# █
 ![Profile Views](https://komarev.com/ghpvc/?username=mremon01634-wq&color=00ff41&style=flat-square&label=PROFILE+VIEWS)
 
 </div>
+
+## `> ls ~/portfolio --vip`
+
+| Project | What it is | Link |
+|---|---|---|
+| 📰 Desh Bangla News 24 | Verified Chattogram news portal | https://desh-bangla-news-ctg.blogspot.com/ |
+| 🎬 EMON CARTOON TV | 3D cartoon Bangla/English/Arabic | https://www.youtube.com/@EmonCartoonTVOfficial |
+| 🛒 EMON Shop | Online products, cash on delivery | https://emonshopctg.blogspot.com/ |
+| 🏠 Ghare Bose Seba | Home services from home | Facebook Page: Ghare Bose Seba |
+| 🤖 AI Master Class | AI video & automation lessons | Facebook: AI Master |
+| 📱 EMON Telecom | Internet & minute packs | WhatsApp: 01879-852758 |
+
+## `> ./services.sh`
+
+```bash
+[✓] AI Video Making        [✓] Cartoon Animation
+[✓] Facebook Page Growth   [✓] Website Making
+[✓] WhatsApp Bot           [✓] Online Business Setup
+```
